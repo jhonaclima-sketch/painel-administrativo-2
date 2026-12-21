@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Painel Administrativo 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M7 15l4-5 3 3 5-7"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1.6"/><circle cx="19" cy="21" r="1.6"/><path d="M2.5 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L21.5 7H6"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06A1.7 1.7 0 0 0 15 19.4a1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09c.24.7.85 1.3 1.55 1.51.6.18 1.27.06 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9c.22.6.82 1.2 1.51 1.45H21a2 2 0 1 1 0 4h-.09c-.7.24-1.3.85-1.51 1.55z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 20a2 2 0 0 1-3.4 0"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-head" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></symbol>
+    <symbol id="i-watch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="6"/><path d="M12 9v3l2 2M9.5 2.5h5l-.7 4h-3.6zM9.5 21.5h5l-.7-4h-3.6z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2.4"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-shoe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17V8l6 3 4-2 3 3 5 2v3z"/><path d="M3 20h18"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 5.6L16 3a4 4 0 0 1-8 0L3.6 5.6a2 2 0 0 0-1.2 2.5L4 12l2-1v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9l2 1 1.6-3.9a2 2 0 0 0-1.2-2.5z"/></symbol>
+    <symbol id="i-lamp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l3 9H5z"/><path d="M12 12v6M8 21h8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9zM19 15l.9 2.8L22.7 18.7l-2.8.9L19 22.4l-.9-2.8-2.8-.9 2.8-.9z"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Menu principal">
+    <div class="brand">
+      <div class="brand-mark"><svg><use href="#i-spark"/></svg></div>
+      <div>
+        <div class="brand-name">Aurora Store</div>
+        <div class="brand-sub">Painel Admin</div>
+      </div>
+    </div>
+
+    <div class="nav-label">Menu</div>
+    <nav id="mainNav">
+      <button class="nav-item active" data-view="visao"><svg><use href="#i-grid"/></svg>Visão geral</button>
+      <button class="nav-item" data-view="vendas"><svg><use href="#i-chart"/></svg>Vendas</button>
+      <button class="nav-item" data-view="produtos"><svg><use href="#i-box"/></svg>Produtos<span class="nav-badge" id="badgeProdutos">8</span></button>
+      <button class="nav-item" data-view="clientes"><svg><use href="#i-users"/></svg>Clientes</button>
+      <button class="nav-item" data-view="pedidos"><svg><use href="#i-cart"/></svg>Pedidos<span class="nav-badge" id="badgePedidos">2</span></button>
+      <button class="nav-item" data-view="config"><svg><use href="#i-gear"/></svg>Configurações</button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="promo">
+        <strong>Meta do mês: 87%</strong>
+        <p>Faltam R$ 42.250 para bater a meta de R$ 327 mil de dezembro.</p>
+        <button type="button" data-goto="vendas">Ver vendas</button>
+      </div>
+      <div class="user-chip">
+        <div class="avatar">JF</div>
+        <div><b>Jonathan Fragoso</b><span>Administrador</span></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu"><svg><use href="#i-menu"/></svg></button>
+      <div class="page-head">
+        <h1 id="pageTitle">Visão geral</h1>
+        <p id="pageSub">Acompanhe o desempenho da sua loja em tempo real.</p>
+      </div>
+      <div class="top-actions">
+        <div class="search-wrap">
+          <svg><use href="#i-search"/></svg>
+          <input id="globalSearch" type="search" placeholder="Buscar produto…" aria-label="Busca geral" autocomplete="off">
+          <div class="search-results" id="searchResults"></div>
+        </div>
+        <div class="notif-wrap">
+          <button class="icon-btn" id="notifBtn" aria-label="Notificações"><svg><use href="#i-bell"/></svg><span class="dot" id="notifDot"></span></button>
+          <div class="notif-panel" id="notifPanel">
+            <header><b>Notificações</b><button class="link-btn" id="markRead">Marcar como lidas</button></header>
+            <div id="notifList"></div>
+          </div>
+        </div>
+        <button class="icon-btn" id="themeBtn" aria-label="Alternar tema claro e escuro"><svg><use href="#i-moon"/></svg></button>
+      </div>
+    </div>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="view active" id="view-visao">
+      <div class="hero">
+        <h2>Olá, Jonathan 👋</h2>
+        <p>Sua loja faturou <strong>R$ 284.750</strong> nos últimos 30 dias, com crescimento de 18,2% em relação ao mês anterior. Continue assim!</p>
+        <button class="btn white" data-goto="pedidos">Ver pedidos recentes <svg><use href="#i-arrow"/></svg></button>
+      </div>
+
+      <div class="grid metrics" id="metrics"></div>
+
+      <div class="grid cols-2-1">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Receita</h2>
+              <p id="chartCaption">Últimos 30 dias</p>
+            </div>
+            <div class="seg" id="periodSeg" role="group" aria-label="Período do gráfico">
+              <button data-period="7d">7 dias</button>
+              <button data-period="30d" class="active">30 dias</button>
+              <button data-period="12m">12 meses</button>
+            </div>
+          </div>
+          <div class="chart-total" id="chartTotal">R$ 0</div>
+          <div class="chart-wrap">
+            <div id="mainChart"></div>
+            <div class="chart-tip" id="chartTip"></div>
+          </div>
+        </div>
+
+        <div class="card hoverable">
+          <div class="card-head"><div><h2>Vendas por categoria</h2><p>Participação no mês</p></div></div>
+          <div class="donut-flex">
+            <div class="donut-box">
+              <svg width="190" height="190" viewBox="0 0 190 190" id="donutSvg" role="img" aria-label="Gráfico de rosca das vendas por categoria"></svg>
+              <div class="donut-center"><b>R$ 284,8 mil</b><span>total do mês</span></div>
+            </div>
+            <ul class="legend" id="donutLegend"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid cols-1-1">
+        <div class="card hoverable">
+          <div class="card-head"><div><h2>Vendas por dia da semana</h2><p>Pedidos na última semana</p></div></div>
+          <div class="bars" id="weekBars"></div>
+        </div>
+        <div class="card hoverable">
+          <div class="card-head"><div><h2>Produtos mais vendidos</h2><p>Top 4 do mês</p></div>
+            <button class="mini-btn" data-goto="produtos">Ver todos</button></div>
+          <div class="rank-list" id="topProducts"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><div><h2>Pedidos recentes</h2><p>Últimas movimentações da loja</p></div>
+          <button class="mini-btn" data-goto="pedidos">Ver todos os pedidos</button></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Cliente</th><th>Produto</th><th>Data</th><th>Valor</th><th>Status</th></tr></thead>
+          <tbody id="recentOrders"></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <!-- ============ VENDAS ============ -->
+    <section class="view" id="view-vendas">
+      <div class="grid cols-3" id="salesCards"></div>
+      <div class="card" style="margin-bottom:18px">
+        <div class="card-head"><div><h2>Receita mensal</h2><p>Últimos 8 meses, em milhares de reais</p></div></div>
+        <div class="bars" id="monthBars"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><div><h2>Transações</h2><p>Filtre por forma de pagamento</p></div></div>
+        <div class="toolbar">
+          <div class="chips" id="payChips">
+            <button class="chip active" data-pay="todos">Todas</button>
+            <button class="chip" data-pay="Pix">Pix</button>
+            <button class="chip" data-pay="Cartão">Cartão</button>
+            <button class="chip" data-pay="Boleto">Boleto</button>
+          </div>
+          <div class="search-wrap"><svg><use href="#i-search"/></svg>
+            <input id="salesSearch" type="search" placeholder="Buscar cliente…" aria-label="Buscar transação"></div>
+        </div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Cliente</th><th>Pagamento</th><th>Data</th><th>Valor</th><th>Status</th></tr></thead>
+          <tbody id="salesTable"></tbody>
+        </table></div>
+        <div class="empty" id="salesEmpty" hidden><svg><use href="#i-search"/></svg><br>Nenhuma transação encontrada.</div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUTOS ============ -->
+    <section class="view" id="view-produtos">
+      <div class="toolbar">
+        <div class="chips" id="prodChips">
+          <button class="chip active" data-cat="todos">Todos</button>
+          <button class="chip" data-cat="Eletrônicos">Eletrônicos</button>
+          <button class="chip" data-cat="Moda">Moda</button>
+          <button class="chip" data-cat="Casa">Casa</button>
+          <button class="chip" data-cat="Beleza">Beleza</button>
+        </div>
+        <div class="search-wrap"><svg><use href="#i-search"/></svg>
+          <input id="prodSearch" type="search" placeholder="Buscar produto…" aria-label="Buscar produto"></div>
+        <button class="btn" id="addProductBtn"><svg><use href="#i-plus"/></svg>Novo produto</button>
+      </div>
+      <div class="prod-grid" id="prodGrid"></div>
+      <div class="empty card" id="prodEmpty" hidden><svg><use href="#i-box"/></svg><br>Nenhum produto encontrado com esse filtro.</div>
+    </section>
+
+    <!-- ============ CLIENTES ============ -->
+    <section class="view" id="view-clientes">
+      <div class="grid cols-3" id="clientCards"></div>
+      <div class="card">
+        <div class="card-head"><div><h2>Base de clientes</h2><p>Quem mais compra na sua loja</p></div></div>
+        <div class="toolbar">
+          <div class="chips" id="clientChips">
+            <button class="chip active" data-tier="todos">Todos</button>
+            <button class="chip" data-tier="vip">VIP</button>
+            <button class="chip" data-tier="ativo">Ativos</button>
+            <button class="chip" data-tier="novo">Novos</button>
+          </div>
+          <div class="search-wrap"><svg><use href="#i-search"/></svg>
+            <input id="clientSearch" type="search" placeholder="Buscar cliente ou cidade…" aria-label="Buscar cliente"></div>
+        </div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Cliente</th><th>Cidade</th><th>Pedidos</th><th>Total gasto</th><th>Nível</th></tr></thead>
+          <tbody id="clientTable"></tbody>
+        </table></div>
+        <div class="empty" id="clientEmpty" hidden><svg><use href="#i-users"/></svg><br>Nenhum cliente encontrado.</div>
+      </div>
+    </section>
+
+    <!-- ============ PEDIDOS ============ -->
+    <section class="view" id="view-pedidos">
+      <div class="grid cols-3" id="orderCards"></div>
+      <div class="card">
+        <div class="card-head"><div><h2>Todos os pedidos</h2><p>Use o botão de ação para avançar o status</p></div></div>
+        <div class="toolbar">
+          <div class="chips" id="orderChips">
+            <button class="chip active" data-status="todos">Todos</button>
+            <button class="chip" data-status="pago">Pagos</button>
+            <button class="chip" data-status="enviado">Enviados</button>
+            <button class="chip" data-status="pendente">Pendentes</button>
+            <button class="chip" data-status="cancelado">Cancelados</button>
+          </div>
+          <div class="search-wrap"><svg><use href="#i-search"/></svg>
+            <input id="orderSearch" type="search" placeholder="Buscar por cliente ou nº…" aria-label="Buscar pedido"></div>
+        </div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Pedido</th><th>Produto</th><th>Data</th><th>Valor</th><th>Status</th><th>Ação</th></tr></thead>
+          <tbody id="orderTable"></tbody>
+        </table></div>
+        <div class="empty" id="orderEmpty" hidden><svg><use href="#i-cart"/></svg><br>Nenhum pedido com esse filtro.</div>
+      </div>
+    </section>
+
+    <!-- ============ CONFIGURAÇÕES ============ -->
+    <section class="view" id="view-config">
+      <div class="grid cols-1-1">
+        <div class="card">
+          <div class="card-head"><div><h2>Dados da loja</h2><p>Informações exibidas para os clientes</p></div></div>
+          <form id="storeForm" class="form-grid">
+            <div class="field"><label for="storeName">Nome da loja</label><input id="storeName" value="Aurora Store" required></div>
+            <div class="field"><label for="storeEmail">E-mail de contato</label><input id="storeEmail" type="email" value="contato@aurorastore.com.br" required></div>
+            <div class="field"><label for="storePhone">WhatsApp</label><input id="storePhone" value="(42) 99999-0000"></div>
+            <div class="field"><label for="storeCity">Cidade</label><input id="storeCity" value="Ponta Grossa — PR"></div>
+            <div class="field full"><label for="storeDesc">Descrição</label><textarea id="storeDesc" rows="3">Produtos selecionados com entrega rápida para todo o Brasil.</textarea></div>
+            <div class="field full"><button class="btn" type="submit"><svg><use href="#i-check"/></svg>Salvar alterações</button></div>
+          </form>
+        </div>
+
+        <div>
+          <div class="card" style="margin-bottom:18px">
+            <div class="card-head"><div><h2>Preferências</h2><p>Ative ou desative quando quiser</p></div></div>
+            <div class="switch-row">
+              <div class="s-main"><b>Notificações de pedidos</b><small>Avisar a cada novo pedido recebido</small></div>
+              <button class="switch on" data-pref="Notificações de pedidos" aria-label="Notificações de pedidos"></button>
+            </div>
+            <div class="switch-row">
+              <div class="s-main"><b>Alerta de estoque baixo</b><small>Avisar quando um produto tiver menos de 10 unidades</small></div>
+              <button class="switch on" data-pref="Alerta de estoque baixo" aria-label="Alerta de estoque baixo"></button>
+            </div>
+            <div class="switch-row">
+              <div class="s-main"><b>Relatório semanal por e-mail</b><small>Resumo de vendas toda segunda-feira</small></div>
+              <button class="switch" data-pref="Relatório semanal" aria-label="Relatório semanal"></button>
+            </div>
+            <div class="switch-row">
+              <div class="s-main"><b>Modo escuro</b><small>Tema azul-marinho para usar à noite</small></div>
+              <button class="switch" id="darkSwitch" aria-label="Modo escuro"></button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><div><h2>Cor do painel</h2><p>Escolha a cor principal do tema</p></div></div>
+            <div class="swatches" id="accentSwatches">
+              <button class="swatch-btn active" data-accent="#2563eb" data-accent2="#06b6d4" style="background:linear-gradient(135deg,#2563eb,#06b6d4)" aria-label="Azul e ciano"></button>
+              <button class="swatch-btn" data-accent="#0891b2" data-accent2="#14b8a6" style="background:linear-gradient(135deg,#0891b2,#14b8a6)" aria-label="Ciano e verde-água"></button>
+              <button class="swatch-btn" data-accent="#059669" data-accent2="#84cc16" style="background:linear-gradient(135deg,#059669,#84cc16)" aria-label="Verde"></button>
+              <button class="swatch-btn" data-accent="#ea580c" data-accent2="#f59e0b" style="background:linear-gradient(135deg,#ea580c,#f59e0b)" aria-label="Laranja"></button>
+              <button class="swatch-btn" data-accent="#db2777" data-accent2="#f43f5e" style="background:linear-gradient(135deg,#db2777,#f43f5e)" aria-label="Rosa"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="modal-back" id="modalBack">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h2 id="modalTitle">Novo produto</h2>
+    <p class="sub">Preencha os dados e ele aparece na grade na hora.</p>
+    <form id="productForm" class="form-grid">
+      <div class="field full"><label for="pName">Nome do produto</label><input id="pName" required placeholder="Ex.: Teclado mecânico RGB"></div>
+      <div class="field"><label for="pCat">Categoria</label>
+        <select id="pCat"><option>Eletrônicos</option><option>Moda</option><option>Casa</option><option>Beleza</option></select></div>
+      <div class="field"><label for="pPrice">Preço (R$)</label><input id="pPrice" type="number" min="1" step="0.01" required placeholder="199,90"></div>
+      <div class="field"><label for="pStock">Estoque</label><input id="pStock" type="number" min="0" required placeholder="50"></div>
+      <div class="field"><label for="pSold">Vendidos no mês</label><input id="pSold" type="number" min="0" value="0"></div>
+      <div class="modal-actions field full">
+        <button type="button" class="btn ghost" id="cancelModal">Cancelar</button>
+        <button type="submit" class="btn"><svg><use href="#i-plus"/></svg>Adicionar produto</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"><svg><use href="#i-check"/></svg><span id="toastText"></span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
